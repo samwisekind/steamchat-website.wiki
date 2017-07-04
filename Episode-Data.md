@@ -1,12 +1,13 @@
 ## Request
 
 #### Request Endpoint
-`/api/episode/{id}`
+`/api/{type}/{id}`
 
 ###### Request Endpoint Parameters
 
 | Parameter | Notes |
 |---|---|
+| `{type}` | Episode `type` <br /><br /> Accepted values: `episode`, `snack` |
 | `{id}` | Episode `id` |
 
 #### Request Method
